@@ -1,0 +1,3 @@
+# remote override: keep the T3 relay off subscription nodes
++rules:
+  - PROCESS-NAME,cloudflared,DIRECT
